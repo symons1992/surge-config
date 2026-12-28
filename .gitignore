@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/Default.conf
+!/WgetCloud.conf
+!/WgetCloud-Tailscale.conf
+!/WgetCloud-Tailscale-Claude.conf
